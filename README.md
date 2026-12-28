@@ -59,20 +59,11 @@ A abordagem permite estruturar um processo de priorização mais consistente, es
 - NumPy
 - Scikit-learn
 - Random Forest
-- SQL [se utilizado]
-- [Demais tecnologias utilizadas]
 
 ## 9. Project Architecture
 
 Data Sources → Data Integration → ETL → Feature Engineering → Random Forest → Lead Scoring → Commercial Prioritization
 
-## 10. Repository Structure
-
-[Descrever a organização dos arquivos e módulos do projeto]
-
-## 11. Results & Evaluation
-
-[Apresentar as métricas de avaliação do modelo, principais resultados e limitações identificadas.]
 
 ## 12. Conclusion
 
